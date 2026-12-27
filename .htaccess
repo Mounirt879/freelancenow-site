@@ -1,4 +1,4 @@
-# FreelanceNow site v13: static pages only. Security headers, HTTPS only, no directory listing.
+# FreelanceNow site v16: static pages only. Security headers, HTTPS only, no directory listing.
 Options -Indexes -MultiViews +SymLinksIfOwnerMatch
 ServerSignature Off
 DirectoryIndex index.html
@@ -19,6 +19,9 @@ RewriteCond %{HTTP:X-Forwarded-Proto} !https
 RewriteRule ^ https://freelancenow.io%{REQUEST_URI} [R=301,L]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteRule ^ https://freelancenow.io%{REQUEST_URI} [R=301,L]
+# one address per home page: /index.html -> /, /fr/index.html -> /fr/
+RewriteCond %{THE_REQUEST} \s/+((?:es|fr|ar)/)?index\.html[\s?] [NC]
+RewriteRule ^((?:es|fr|ar)/)?index\.html$ https://freelancenow.io/$1 [R=301,L,NC]
 # nothing but the site's own files is ever served
 RewriteRule (^|/)\.(?!well-known/) - [F]
 RewriteRule \.(php|phtml|php\d|phar|cgi|pl|py|sh|asp|aspx|jsp|sql|bak|zip|tar|gz|env|ini|log)$ - [F,NC]

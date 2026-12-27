@@ -16,6 +16,15 @@
       var a=reveal.querySelector("a");if(a)a.focus();
     });
   }
+  // On a phone, one tap goes to the right store (the page links already carry the campaign tag).
+  var ua=navigator.userAgent||"",kind=/android/i.test(ua)?"play.google.com":(/iphone|ipad|ipod/i.test(ua)?"apps.apple.com":"");
+  if(kind){
+    var st=document.querySelector('a.store[href*="'+kind+'"]');
+    if(st){
+      document.querySelectorAll('.bar-work,.btn-w,.burger a[href$="#get-app"]').forEach(function(a){if((a.getAttribute("href")||"").indexOf("#get-app")>-1)a.href=st.href});
+      if(!need)document.querySelectorAll(".bar-find").forEach(function(a){a.href=st.href});
+    }
+  }
   document.querySelectorAll("details.langs,details.burger").forEach(function(d){
     document.addEventListener("click",function(e){if(d.open&&!d.contains(e.target))d.open=false});
   });

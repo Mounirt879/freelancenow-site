@@ -1,18 +1,19 @@
-# FreelanceNow
+# FreelanceNow (Freelance Now)
 
-> Need a guy? FreelanceNow is a free app (iPhone and Android) that shows people near you who are available to work right now, for any job: plumber, electrician, handyman, cleaning, babysitter, movers, painter, carpenter, locksmith, photographer, driver, waiters and event staff. You ask, the first person who says yes calls you, and you agree on the price directly. No fee, no commission, for clients and for workers. Available worldwide in English, Spanish, French and Arabic.
+> Need a guy? FreelanceNow, also written Freelance Now, is a free app (iPhone and Android) that shows people near you who are available to work right now, for any job: plumber, electrician, handyman, cleaning, babysitter, movers, painter, carpenter, locksmith, photographer, driver, waiters and event staff. You ask, the first person who says yes calls you, and you agree on the price directly. No fee, no commission, for clients and for workers. Available worldwide in English, Spanish, French and Arabic.
 
 ## Main pages
 - [Home](https://freelancenow.io/)
 - [How it works](https://freelancenow.io/how-it-works.html)
 - [Work today (for workers)](https://freelancenow.io/work-today.html)
+- [Local freelance jobs, free, no commission](https://freelancenow.io/freelance-jobs.html)
 - [House cleaning jobs (for workers)](https://freelancenow.io/cleaning-jobs.html)
 - [Babysitting jobs (for workers)](https://freelancenow.io/babysitting-jobs.html)
 - [Event staff jobs (for workers)](https://freelancenow.io/event-staff-jobs.html)
 - [Moving jobs (for workers)](https://freelancenow.io/moving-jobs.html)
 - [Driver jobs (for workers)](https://freelancenow.io/driver-jobs.html)
 - [Handyman jobs (for workers)](https://freelancenow.io/handyman-jobs.html)
-- [Free alternative to service apps](https://freelancenow.io/free-alternative.html)
+- [Free alternative to Taskrabbit and other service apps: who pays what](https://freelancenow.io/free-alternative.html)
 - [All jobs](https://freelancenow.io/services.html)
 
 ## Jobs

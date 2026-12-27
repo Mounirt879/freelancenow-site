@@ -256,3 +256,18 @@ html[lang=ar] h1{line-height:1.25}html[lang=ar] h2,html[lang=ar] h3{line-height:
 [dir=rtl] .bubble::after{left:auto;right:0;border-left:0;border-right:14px solid #fff}
 [dir=rtl] .faq summary::after{margin-right:auto}
 @media (max-width:860px){[dir=rtl] header nav a{margin-right:0}[dir=rtl] .card{border-left:0;border-right:5px solid var(--go)}}
+/* v16 */
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 5vw;padding:46px 5vw 20px}
+.duo.one{grid-template-columns:minmax(0,820px);padding:36px 5vw 20px}
+.duo h2{font-size:28px;line-height:1.1;margin:0 0 12px}
+.duo p{margin:0;color:var(--soft);max-width:68ch}
+.duo .cmp td a{color:var(--blue)}
+table.cmp td:last-child{text-align:start;font-weight:500;color:var(--ink)}
+.list.plain h2{margin:0 0 6px;font:800 22px/1.25 SG;letter-spacing:0}
+html[lang=ar] .list.plain h2{font-family:Kufi,SG,sans-serif}
+.joblinks .w a{background:var(--ink);border-color:var(--ink);color:#fff}
+.joblinks .w a:hover{border-color:var(--go)}
+@media (max-width:860px){.duo{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:480px){table.cmp th,table.cmp td{padding:12px 8px;font-size:16px}.duo h2{font-size:24px}}
+.duo .cmp caption{font-weight:500;font-size:15px;color:var(--soft)}
+@media (max-width:480px){.getapp{padding:26px 16px}.getapp .store{padding:8px 8px 8px 9px;gap:8px}.getapp .store b{font-size:16px}}
